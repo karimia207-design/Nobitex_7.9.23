@@ -1,0 +1,33 @@
+
+> nobitex-scanner-android@7.9.23 android:prepare
+> node scripts/prepare-android.mjs
+
+
+> nobitex-scanner-android@7.9.23 build:web
+> node scripts/build-web.mjs
+
+Web assets for Android prepared in ./www
+✔ Adding native android project in android in 785.60ms
+✔ add in 786.93ms
+✔ Copying web assets from www to android/app/src/main/assets/public in 107.65ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 8.70ms
+✔ copy android in 211.75ms
+✔ Updating Android plugins in 37.34ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 1.21s
+✔ Syncing Gradle in 967.40μs
+[success] android platform added!
+Follow the Developer Workflow guide to get building:
+https://capacitorjs.com/docs/basics/workflow
+✔ Copying web assets from www to android/app/src/main/assets/public in 344.10ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 5.60ms
+✔ copy android in 555.82ms
+✔ Updating Android plugins in 28.80ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 775.90ms
+[info] Sync finished in 1.652s
+Android project prepared. Use assembleRelease with NOBITEX_ANDROID_KEYSTORE_PATH, or assembleDebug only for temporary testing.

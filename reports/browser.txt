@@ -1,0 +1,7 @@
+Synthetic Chromium regression: simulated feed, controlled clock, strategy fixture and persisted test preferences. No live exchange, device or OS notifications.
+hidden = document.hidden with monitor enabled, confirmed native call before showing the page. blocked = same with simulated channel refusal; no fallback or duplicate. Each Android case asserted exactly one confirmed native call and no desktop API calls.
+The initial fixture used an 80 ms wait (render throttle: 800 ms) and changed cost approval only in memory (discarded on resume). The final test waits for rendered status and saves its fixture settings before hiding.
+Chromium 153.0.8010.12 android www/index.html 390px, bundled bridge / mock Android: PASS. One synthetic candidate, 2 stats responses, 6s gate, filter 0 of 1 -> 1 of 1, unchanged policy, expiry, history after reload, no page errors.
+Chromium 153.0.8010.12 web web/index.html 1366px, simulated local web API: PASS. One synthetic candidate, 2 stats responses, 6s gate, filter 0 of 1 -> 1 of 1, unchanged policy, expiry, history after reload, no page errors.
+Chromium 153.0.8010.12 hidden www/index.html 390px, bundled bridge / mock Android: PASS. One synthetic candidate, 2 stats responses, 6s gate, filter 0 of 1 -> 1 of 1, unchanged policy, expiry, history after reload, no page errors.
+Chromium 153.0.8010.12 blocked www/index.html 390px, bundled bridge / mock Android: PASS. One synthetic candidate, 2 stats responses, 6s gate, filter 0 of 1 -> 1 of 1, unchanged policy, expiry, history after reload, no page errors.
